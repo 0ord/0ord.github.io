@@ -1,2 +1,0 @@
-# pwnGuru
-my site 
